@@ -31,12 +31,16 @@ Each note has a unique color and layout for a visually pleasing experience.
    ```bash
    git clone https://github.com/NadaRaghieb/Notes-app.git
 2. Navigate to the project folder:
-    cd notes-app
+   ```bash
+   cd notes-app
 3. Install dependencies:
-    npm install
+   ```bash
+   npm install
 4. Start the development serve:
-    npm start
+   ```bash
+   npm start
 5. Open your browser and visit:
+   ```bash
     http://localhost:3000
     
 
